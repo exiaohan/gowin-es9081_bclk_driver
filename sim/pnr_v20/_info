@@ -1,0 +1,90 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/GOWIN_PRJ/ES9081_BCLK_ONLY/sim
+T_opt
+!s110 1792497662
+VDA:Vm?hY[EdPfUE`0[kgc3
+04 18 4 work tb_postroute_phase fast 0
+05 3 4 gowin GSR fast 0
+=1-107c6171618c-6ad757fb-353-9f88
+o-quiet -auto_acc_if_foreign -work pnr_v20 -L gowin
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2020.4;71
+ves9081_bclk_only_top
+Z2 !s110 1792497657
+!i10b 1
+!s100 gz:9oMWkF]l`SFGL5g>hF2
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I@63z7AzdkV<N@NM;Rj_HS1
+R0
+w1792497371
+8..\impl\pnr\es9081_bclk_only.vo
+F..\impl\pnr\es9081_bclk_only.vo
+!i122 0
+L0 8 44751
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z6 !s108 1792497656.000000
+Z7 !s107 ..\tb\tb_postroute_phase.v|..\src\es9081_tone.v|..\impl\pnr\es9081_bclk_only.vo|
+Z8 !s90 -quiet|-work|pnr_v20|..\impl\pnr\es9081_bclk_only.vo|..\src\es9081_tone.v|..\tb\tb_postroute_phase.v|
+!i113 0
+Z9 o-quiet -work pnr_v20 -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+ves9081_tone
+R2
+!i10b 1
+!s100 58O40hX`529ZHfV5dKM`l2
+R3
+IHINMMXhkGXhM@?g9b>1WJ3
+R0
+w1792497227
+8..\src\es9081_tone.v
+F..\src\es9081_tone.v
+!i122 0
+L0 6 481
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
+vtb_postroute_phase
+R2
+!i10b 1
+!s100 A=7[dThJi9eBQ=h9kOX5c1
+R3
+I[GFWT0NTN;gHV7`QJjZHe2
+R0
+w1792497656
+8..\tb\tb_postroute_phase.v
+F..\tb\tb_postroute_phase.v
+!i122 0
+L0 4 31
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1

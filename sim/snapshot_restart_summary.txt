@@ -1,0 +1,4 @@
+
+# RESULT: PASS snapshot interrupted by FPGA lock loss; reinitialized, resumed eight-channel audio and read exactly one new E0/EA/EB snapshot
+# Errors: 0, Warnings: 0
+

@@ -1,0 +1,4 @@
+
+# RESULT: PASS routed pROM and all TDM8 physical outputs match verified RTL for 226400 BCLK cycles
+# Errors: 0, Warnings: 12
+

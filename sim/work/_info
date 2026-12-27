@@ -1,0 +1,575 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/GOWIN_PRJ/ES9081_BCLK_ONLY/sim
+T_opt
+!s110 1792465905
+V2[FUa;d66cGAj@Q?7R?hh3
+04 12 4 work tb_bclk_only fast 0
+=1-107c6171618c-6ad6dbf1-1e7-84d8
+o-quiet -auto_acc_if_foreign -work work -L gowin -g FAULT=1
+Z1 tCvgOpt 0
+n@_opt
+Z2 OL;O;2020.4;71
+R0
+T_opt1
+!s110 1792581292
+VddgRaRB14D@MWNGEjkc4X3
+04 12 4 work tb_fpga_wait fast 0
+Z3 05 3 4 gowin GSR fast 0
+=1-107c6171618c-6ad89eac-c7-3b08
+o-quiet -auto_acc_if_foreign -work work -L gowin_fast -L gowin -g BLOCK_STAGE=4
+R1
+n@_opt1
+R2
+T_opt2
+!s110 1792498622
+VO<a0chDKMT=KE`3_6OBgh1
+04 14 4 work tb_clock_reset fast 0
+R3
+=1-107c6171618c-6ad75bbd-371-2284
+o-quiet -auto_acc_if_foreign -work work -L gowin
+R1
+n@_opt2
+R2
+R0
+vAudio_PLL_STAGE
+Z4 !s110 1792580797
+!i10b 1
+!s100 Wf8eeR_Pm<KS[HB6ZSdm61
+Z5 !s11b Dg1SIo80bB@j0V0VzS_@n1
+INEOkJSBRg5<5TCPZRRkbA2
+R0
+Z6 w1792495955
+8..\src\audio_pll_stage.v
+F..\src\audio_pll_stage.v
+!i122 36
+L0 11 173
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 OL;L;2020.4;71
+r1
+!s85 0
+31
+Z9 !s108 1792580796.000000
+Z10 !s107 ..\tb\tb_heartbeat_period.v|..\tb\tb_fpga_wait.v|..\tb\tb_tone_serial.v|..\tb\tb_i2c_errors.v|..\tb\tb_clock_reset.v|..\tb\tb_bclk_only.v|..\tb\es9081_model.v|..\tb\gowin_iobuf_sim.v|..\src\es9081_bclk_only_top.v|..\src\es9081_init.v|..\src\es9081_log.v|..\src\i2c_register.v|..\src\i2c_master.v|..\src\uart_tx.v|..\src\bclk_pll.v|..\src\es9081_tone.v|..\src\pll_init.v|..\src\audio_pll_stage.v|
+Z11 !s90 -quiet|-work|work|..\src\audio_pll_stage.v|..\src\pll_init.v|..\src\es9081_tone.v|..\src\bclk_pll.v|..\src\uart_tx.v|..\src\i2c_master.v|..\src\i2c_register.v|..\src\es9081_log.v|..\src\es9081_init.v|..\src\es9081_bclk_only_top.v|..\tb\gowin_iobuf_sim.v|..\tb\es9081_model.v|..\tb\tb_bclk_only.v|..\tb\tb_clock_reset.v|..\tb\tb_i2c_errors.v|..\tb\tb_tone_serial.v|..\tb\tb_fpga_wait.v|..\tb\tb_heartbeat_period.v|
+!i113 0
+Z12 o-quiet -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+n@audio_@p@l@l_@s@t@a@g@e
+vbclk_pll
+R4
+!i10b 1
+!s100 HOAzGAdV]0XD_Ni0zR>0U2
+R5
+IZG?P^YVaEFb:dHoo`_@k]2
+R0
+Z13 w1792580557
+Z14 8..\src\bclk_pll.v
+Z15 F..\src\bclk_pll.v
+!i122 36
+Z16 L0 4 53
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vBUFG
+R4
+!i10b 1
+!s100 ;gJ]bz=hW1QR;4_XZgjSd2
+R5
+IPTCA^j>^c8cZ^D?^=BL7L3
+R0
+Z17 w1792425507
+Z18 8..\tb\gowin_iobuf_sim.v
+Z19 F..\tb\gowin_iobuf_sim.v
+!i122 36
+L0 16 3
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+n@b@u@f@g
+ves9081_bclk_only_top
+R4
+!i10b 1
+!s100 igoKj]_V0JK]3H7_Pd:G[1
+R5
+IVbnOCZC?;j^:UTOFiGdc@3
+R0
+w1792498488
+8..\src\es9081_bclk_only_top.v
+F..\src\es9081_bclk_only_top.v
+!i122 36
+L0 2 135
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+ves9081_init
+R4
+!i10b 1
+!s100 z?=Pzh>MU>bNVR0`TjaJ:0
+R5
+I7Go:o<P<9^[]>6aTD:95B2
+R0
+R13
+8..\src\es9081_init.v
+F..\src\es9081_init.v
+!i122 36
+L0 5 394
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+ves9081_log
+R4
+!i10b 1
+!s100 AZ<b=5=d>Egb[illULOnP3
+R5
+IQ3JWEL@:LedeRGiJSa5HE2
+R0
+R13
+8..\src\es9081_log.v
+F..\src\es9081_log.v
+!i122 36
+L0 12 209
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+ves9081_model
+R4
+!i10b 1
+!s100 5gHkb:EfZz<en_2diBgGL0
+R5
+IKHVWHSdPkcNHjd;MOgV9N0
+R0
+R13
+8..\tb\es9081_model.v
+F..\tb\es9081_model.v
+!i122 36
+L0 4 124
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+ves9081_tone
+R4
+!i10b 1
+!s100 imYgdOFSD<mkBSF3VH0mO1
+R5
+IB;X15WnF@3MeJ0n6<4=cB0
+R0
+R13
+8..\src\es9081_tone.v
+F..\src\es9081_tone.v
+!i122 36
+L0 6 489
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vheartbeat_period
+R4
+!i10b 1
+!s100 j3FVaQGP[kFVV>lHUd^ig0
+R5
+IH1e6Q0hC1HP>6Kc==W;^=0
+R0
+R13
+R14
+R15
+!i122 36
+L0 91 18
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vi2c_master
+R4
+!i10b 1
+!s100 1gRmJ@ee[4KhO3Y4a2R=l3
+R5
+I_h`?4MZ5P6YYFoj:OKkGX3
+R0
+w1792464470
+8..\src\i2c_master.v
+F..\src\i2c_master.v
+!i122 36
+L0 4 261
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vi2c_register
+R4
+!i10b 1
+!s100 9g;3HZ`ML=4iRlJf:G_kn2
+R5
+IU:JW288dSkbfQ=nJmE2=M0
+R0
+w1792464568
+8..\src\i2c_register.v
+F..\src\i2c_register.v
+!i122 36
+L0 4 74
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vinteger_pll
+!s110 1792492791
+!i10b 1
+!s100 i7dQYMcXYL;;8i<O@ffnM3
+R5
+I@MYRKQEokn85Q^hN5ibzN3
+R0
+w1792492731
+R14
+R15
+!i122 27
+L0 78 31
+R7
+R8
+r1
+!s85 0
+31
+!s108 1792492791.000000
+!s107 ..\tb\tb_heartbeat_period.v|..\tb\tb_fpga_wait.v|..\tb\tb_tone_serial.v|..\tb\tb_i2c_errors.v|..\tb\tb_clock_reset.v|..\tb\tb_bclk_only.v|..\tb\es9081_model.v|..\tb\gowin_iobuf_sim.v|..\src\es9081_bclk_only_top.v|..\src\es9081_init.v|..\src\es9081_log.v|..\src\i2c_register.v|..\src\i2c_master.v|..\src\uart_tx.v|..\src\bclk_pll.v|..\src\es9081_tone.v|
+!s90 -quiet|-work|work|..\src\es9081_tone.v|..\src\bclk_pll.v|..\src\uart_tx.v|..\src\i2c_master.v|..\src\i2c_register.v|..\src\es9081_log.v|..\src\es9081_init.v|..\src\es9081_bclk_only_top.v|..\tb\gowin_iobuf_sim.v|..\tb\es9081_model.v|..\tb\tb_bclk_only.v|..\tb\tb_clock_reset.v|..\tb\tb_i2c_errors.v|..\tb\tb_tone_serial.v|..\tb\tb_fpga_wait.v|..\tb\tb_heartbeat_period.v|
+!i113 0
+R12
+R1
+vIOBUF
+R4
+!i10b 1
+!s100 E[9mKIPnLI_Si?zMf2??[0
+R5
+I=jAYiJZ<LARN>LLz40[0N3
+R0
+R17
+R18
+R19
+!i122 36
+L0 5 9
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+n@i@o@b@u@f
+vpll_heartbeat
+R4
+!i10b 1
+!s100 B0TUcKSRQA5X3T`;GWVCU0
+R5
+ImAI>W?4<0k_ndo9cF:anJ3
+R0
+R13
+R14
+R15
+!i122 36
+L0 59 11
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vPLL_INIT
+R4
+!i10b 1
+!s100 SEKl[]X0ESCRN`^;4e6P;1
+R5
+I8X4bbH;YNU:lC0lE[OJQ90
+R0
+R6
+8..\src\pll_init.v
+F..\src\pll_init.v
+!i122 36
+L0 3 218
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+n@p@l@l_@i@n@i@t
+vpll_lock_qualifier
+R4
+!i10b 1
+!s100 iO:j=Ucm?T87UN2R?3P0e2
+R5
+I6ndOFl;SRHJi`;^?E1Glg1
+R0
+R13
+R14
+R15
+!i122 36
+L0 73 15
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vtb_bclk_only
+R4
+!i10b 1
+!s100 oeaUhOiG1XZ^]cN@f3@l31
+R5
+ISa7cf<nWCkkY`^HX<nG6T2
+R0
+R13
+8..\tb\tb_bclk_only.v
+F..\tb\tb_bclk_only.v
+!i122 36
+L0 2 300
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vtb_clock_reset
+R4
+!i10b 1
+!s100 V=ZekD:43O>06zmA;KRR90
+R5
+InHhFaf`<fHJC:;CzOAz3k3
+R0
+R13
+8..\tb\tb_clock_reset.v
+F..\tb\tb_clock_reset.v
+!i122 36
+L0 2 79
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vtb_fpga_wait
+R4
+!i10b 1
+!s100 hP7l3Z_iIAYMOk4aAZAbW2
+R5
+I^BY22?@0cV72aeMlz2Ngc2
+R0
+R13
+8..\tb\tb_fpga_wait.v
+F..\tb\tb_fpga_wait.v
+!i122 36
+L0 2 77
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vtb_heartbeat_period
+R4
+!i10b 1
+!s100 dUEL?8oNM9:RdJ?2_gkEJ3
+R5
+IO<>[fiD=d;d<?AV?_CiT?1
+R0
+w1792492790
+8..\tb\tb_heartbeat_period.v
+F..\tb\tb_heartbeat_period.v
+!i122 36
+L0 2 24
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vtb_i2c_errors
+R4
+!i10b 1
+!s100 GHc>j6I4Nf:NnKCV1l@a;0
+R5
+I`_ajWX6dig1EFbn7=0MNQ1
+R0
+w1792464757
+8..\tb\tb_i2c_errors.v
+F..\tb\tb_i2c_errors.v
+!i122 36
+L0 2 40
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vtb_tone_serial
+R4
+!i10b 1
+!s100 h[]mCAA4o2ncU>A[7^l6H2
+R5
+I355`]ako^A>DR24ldD]U80
+R0
+w1792580679
+8..\tb\tb_tone_serial.v
+F..\tb\tb_tone_serial.v
+!i122 36
+L0 2 65
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1
+vuart_tx
+R4
+!i10b 1
+!s100 kLhi__gaI7adL<kf6I7=R0
+R5
+IjReYEKNLc<PVzRhQ]MP<62
+R0
+w1792424200
+8..\src\uart_tx.v
+F..\src\uart_tx.v
+!i122 36
+R16
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R1

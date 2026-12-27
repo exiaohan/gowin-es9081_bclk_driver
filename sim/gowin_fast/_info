@@ -1,0 +1,35 @@
+m255
+K4
+z2
+!s11f vlog 2020.4 2020.10, Oct 13 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/GOWIN_PRJ/ES9081_BCLK_ONLY/sim
+vPLL
+!s110 1792580796
+!i10b 1
+!s100 60X<hm?nQnNbJEhB2ZQ5L0
+!s11b Dg1SIo80bB@j0V0VzS_@n1
+IZ5[Fm?12gOW:FkiG48?cX2
+R0
+w1792495980
+8..\tb\pll_fast_model.v
+F..\tb\pll_fast_model.v
+!i122 29
+L0 4 135
+VDg1SIo80bB@j0V0VzS_@n1
+OL;L;2020.4;71
+r1
+!s85 0
+31
+!s108 1792580796.000000
+!s107 ..\tb\pll_fast_model.v|
+!s90 -quiet|-work|gowin_fast|..\tb\pll_fast_model.v|
+!i113 0
+o-quiet -work gowin_fast -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+tCvgOpt 0
+n@p@l@l

@@ -1,0 +1,12 @@
+[
+  {
+    "reference": "D:\\GOWIN_PRJ\\Tang_M1_SD32_FAT32\\fpga\\src\\audio_pll_stage.v",
+    "copied_to": "src/audio_pll_stage.v",
+    "sha256": "e3361a8ada2347be12a9af98796c47ce838fa0c0cfc2f84601565cb9eb0f1ea5"
+  },
+  {
+    "reference": "D:\\GOWIN_PRJ\\Tang_M1_SD32_FAT32\\fpga\\src\\ddr_pll\\pll_init.v",
+    "copied_to": "src/pll_init.v",
+    "sha256": "502436115e507453e2c139a073f5b56484421311ef57088ce1a16140347957f5"
+  }
+]

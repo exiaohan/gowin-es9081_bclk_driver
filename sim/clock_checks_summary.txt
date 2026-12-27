@@ -1,0 +1,15 @@
+
+# Qualified all three LOCKs for >=2ms; rejected a 1ms lock pulse and recovered after reset
+# RESULT: PASS
+# fault=0 address=48 UART_bytes=1931 writes=71 reads=69 BCLK_edges=2078745
+# RESULT: PASS
+# Blocked stage=1, verified two physical UART diagnostic lines and recovery
+# RESULT: PASS
+# Blocked stage=2, verified two physical UART diagnostic lines and recovery
+# RESULT: PASS
+# Blocked stage=3, verified two physical UART diagnostic lines and recovery
+# RESULT: PASS
+# Blocked stage=4, verified two physical UART diagnostic lines and recovery
+# RESULT: PASS
+All 6 clock/reset checks passed.
+

@@ -1,0 +1,9 @@
+[
+  {
+    "repository": "fpga-gowin-es9081_bclk_only",
+    "omitted_path": "impl/pnr/es9081_bclk_only.fs",
+    "canonical_path": "release/es9081_8ch_1khz_m15db_44k1_tdm8_phase45_v22.fs",
+    "bytes": "35605417",
+    "sha256": "6e36af068a6307fea8e573617944375f2c5eb5d9d06139e8e22a4ea94d4bd98f"
+  }
+]

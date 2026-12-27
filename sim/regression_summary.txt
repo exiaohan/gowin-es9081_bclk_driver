@@ -1,0 +1,102 @@
+
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=0 
+# fault=0 address=48 UART_bytes=913 writes=31 reads=32 BCLK_edges=874538
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=1 
+# fault=1 address=48 UART_bytes=148 writes=0 reads=0 BCLK_edges=121189
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=2 
+# fault=2 address=48 UART_bytes=113 writes=0 reads=1 BCLK_edges=86866
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=3 
+# fault=3 address=48 UART_bytes=279 writes=11 reads=1 BCLK_edges=249621
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=4 
+# fault=4 address=48 UART_bytes=813 writes=31 reads=22 BCLK_edges=776494
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=5 
+# fault=5 address=48 UART_bytes=653 writes=31 reads=16 BCLK_edges=628193
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=6 
+# fault=6 address=48 UART_bytes=604 writes=29 reads=7 BCLK_edges=568268
+# RESULT: PASS
+# fault=0 address=4a UART_bytes=943 writes=31 reads=32 BCLK_edges=903959
+# RESULT: PASS
+# BCLK rising edges in 1ms=11289; expected 11289.6; half-period 44.289ns, no 20ns alternation
+# Gowin PLL model: half period min/max=44.288/44.288 ns; period min/max=88.576/88.576 ns
+# RESULT: PASS
+# RESULT: PASS
+# RESULT: PASS
+# fault=0 address=48 UART_bytes=913 writes=31 reads=29 BCLK_edges=3682879
+# RESULT: PASS
+# fault=0 address=48 UART_bytes=913 writes=31 reads=32 BCLK_edges=874538
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gBAD_REG=127 -gFAULT=4 
+# fault=4 address=48 UART_bytes=449 writes=21 reads=5 BCLK_edges=416298
+# RESULT: PASS
+# fault=0 address=48 UART_bytes=1955 writes=71 reads=72 BCLK_edges=2134978
+# RESULT: PASS
+# fault=0 address=48 UART_bytes=1955 writes=71 reads=72 BCLK_edges=8662458
+# RESULT: PASS
+# fault=0 address=4a UART_bytes=1985 writes=71 reads=72 BCLK_edges=2164399
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=7 -gPLAY_TONE=1 
+# fault=7 address=48 UART_bytes=1955 writes=71 reads=72 BCLK_edges=2134978
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=8 -gPLAY_TONE=1 
+# fault=8 address=48 UART_bytes=1955 writes=71 reads=72 BCLK_edges=2134978
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=10 -gPLAY_TONE=1 
+# fault=10 address=48 UART_bytes=1960 writes=71 reads=69 BCLK_edges=2139134
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=11 -gPLAY_TONE=1 
+# fault=11 address=48 UART_bytes=1960 writes=71 reads=69 BCLK_edges=2139134
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=12 -gPLAY_TONE=1 
+# fault=12 address=48 UART_bytes=1960 writes=71 reads=69 BCLK_edges=2139134
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gBAD_REG=87 -gFAULT=3 -gPLAY_TONE=1 
+# fault=3 address=48 UART_bytes=1114 writes=46 reads=29 BCLK_edges=1071610
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gBAD_REG=87 -gFAULT=4 -gPLAY_TONE=1 
+# fault=4 address=48 UART_bytes=1571 writes=67 reads=45 BCLK_edges=1519677
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=9 -gPLAY_TONE=1 
+# fault=9 address=48 UART_bytes=122 writes=0 reads=0 BCLK_edges=95690
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=13 -gPLAY_TONE=1 
+# fault=13 address=48 UART_bytes=1869 writes=69 reads=67 BCLK_edges=1811854
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=14 -gPLAY_TONE=1 
+# fault=14 address=48 UART_bytes=1886 writes=70 reads=68 BCLK_edges=1828521
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=15 -gPLAY_TONE=1 
+# fault=15 address=48 UART_bytes=1882 writes=70 reads=68 BCLK_edges=1835447
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=16 -gPLAY_TONE=1 
+# fault=16 address=48 UART_bytes=1899 writes=71 reads=69 BCLK_edges=1852107
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=17 -gPLAY_TONE=1 
+# fault=17 address=48 UART_bytes=1819 writes=67 reads=65 BCLK_edges=1762831
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=18 -gPLAY_TONE=1 
+# fault=18 address=48 UART_bytes=1836 writes=68 reads=66 BCLK_edges=1779499
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=19 -gPLAY_TONE=1 
+# fault=19 address=48 UART_bytes=1960 writes=71 reads=70 BCLK_edges=2139434
+# RESULT: PASS
+# vsim -c -L gowin_fast -L gowin -do "run -all; quit -f" work.tb_bclk_only gowin.GSR -gFAULT=20 -gPLAY_TONE=1 
+# fault=20 address=48 UART_bytes=1960 writes=71 reads=71 BCLK_edges=2139734
+# RESULT: PASS
+# Decoded 882 frames/7056 words on DATA5 TDM8: 44.1kHz, 1kHz, 24-bit PCM, 256 BCLK/frame, 1-clock positive WS pulse/delay, CH1..8=0/45/90/135/180/225/270/315deg
+# RESULT: PASS
+# Blocked stage=1, verified two physical UART diagnostic lines and recovery
+# RESULT: PASS
+# Blocked stage=2, verified two physical UART diagnostic lines and recovery
+# RESULT: PASS
+# Blocked stage=3, verified two physical UART diagnostic lines and recovery
+# RESULT: PASS
+# Blocked stage=4, verified two physical UART diagnostic lines and recovery
+# RESULT: PASS
+All 38 regression cases passed.
+
