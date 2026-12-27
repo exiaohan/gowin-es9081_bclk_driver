@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+  <Template>FPGA</Template>
+  <Version>5</Version>
+  <Device name="GW5AST-138C" pn="GW5AST-LV138PG484AC1/I0">gw5ast138c-007</Device>
+  <FileList>
+    <File path="src/es9081_tone.v" type="file.verilog" enable="1"/>
+    <File path="src/audio_pll_stage.v" type="file.verilog" enable="1"/>
+    <File path="src/pll_init.v" type="file.verilog" enable="1"/>
+    <File path="src/bclk_pll.v" type="file.verilog" enable="1"/>
+    <File path="src/es9081_bclk_only_top.v" type="file.verilog" enable="1"/>
+    <File path="src/es9081_init.v" type="file.verilog" enable="1"/>
+    <File path="src/i2c_register.v" type="file.verilog" enable="1"/>
+    <File path="src/i2c_master.v" type="file.verilog" enable="1"/>
+    <File path="src/es9081_log.v" type="file.verilog" enable="1"/>
+    <File path="src/uart_tx.v" type="file.verilog" enable="1"/>
+    <File path="src/es9081_bclk_only.cst" type="file.cst" enable="1"/>
+    <File path="src/es9081_bclk_only.sdc" type="file.sdc" enable="1"/>
+  </FileList>
+</Project>
