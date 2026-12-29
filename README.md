@@ -1,5 +1,9 @@
 # ES9081 v22：44.1kHz TDM8，八通道1kHz/−15dB，相位递增45°
 
+## 功能说明
+
+本项目通过高云 FPGA（GW5AST-LV138PG484AC1/I0）对 ES9081 进行仅 BCLK 配置，并生成测试音：44.1 kHz TDM8、8 个通道各输出 1 kHz 音调、数字音量 −15 dB、通道相位依次递增 45°。
+
 器件GW5AST-LV138PG484AC1/I0，工程D:/GOWIN_PRJ/ES9081_BCLK_ONLY，顶层es9081_bclk_only_top。
 v22按用户要求把v21四线I²S改为SD3单线TDM8，保持8路音调/音量/相位、J13空闲GPIO低电平和启动后一次状态快照。
 
